@@ -50,7 +50,7 @@ plain English. Below are ready-to-paste requests for the changes that come up mo
 ### Change the New Year's Eve notice wording
 
 > In both attached files, change the New Year's Eve notice text to:
-> *"For 2026 New Year's Eve reservations, please call us at (518) 631-2892"*
+> *"For 2026 New Year's Eve reservations, please call Munirs at (518) 631-2892"*
 > Change it everywhere it appears (the cream card, the olive card, and the Install box). Keep
 > the phone number as a tap-to-call link. Give me back both files.
 
