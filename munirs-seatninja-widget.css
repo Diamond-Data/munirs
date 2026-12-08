@@ -111,6 +111,31 @@
   opacity: 0.8;
 }
 
+/* Notice between the Book a Table and Join Wait List buttons
+   (e.g. "For 2026 New Year's Eve reservations, please call us at ...") */
+.munirs-reserve__notice {
+  margin: 14px auto;
+  max-width: 320px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 0.98rem;
+  line-height: 1.4;
+  color: var(--mn-olive);
+}
+.munirs-reserve__notice a {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+.munirs-reserve__notice a:hover { color: var(--mn-olive-deep); }
+.munirs-reserve__notice a:focus-visible {
+  outline: 3px solid var(--mn-gold);
+  outline-offset: 2px;
+}
+
 /* Address footer */
 .munirs-reserve__addr {
   margin: 22px 0 0;
@@ -133,7 +158,9 @@
 .munirs-reserve--olive .munirs-reserve__tag,
 .munirs-reserve--olive .munirs-reserve__title,
 .munirs-reserve--olive .munirs-reserve__note,
+.munirs-reserve--olive .munirs-reserve__notice,
 .munirs-reserve--olive .munirs-reserve__addr { color: var(--mn-cream); }
+.munirs-reserve--olive .munirs-reserve__notice a:hover { color: var(--mn-cream-soft); }
 .munirs-reserve--olive .munirs-reserve__tag::before,
 .munirs-reserve--olive .munirs-reserve__tag::after { background: var(--mn-cream); }
 .munirs-reserve--olive .munirs-reserve__olive { background: var(--mn-cream); }
